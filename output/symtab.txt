@@ -1,0 +1,10 @@
+SYMBOL    ADDRESS   VALUE     CSECT       RELOCATABLE EXTERNAL  DEFINED   
+--------------------------------------------------------------------------
+REF4      0011      0011      PROGA       YES         NO        NO        
+REF3      0007      0007      PROGA       YES         NO        NO        
+REF2      0004      0004      PROGA       YES         NO        NO        
+VALA      000E      000E      PROGA       YES         NO        NO        
+REF1      0000      0000      PROGA       YES         NO        NO        
+VALC      0000      0000      PROGA       YES         YES       NO        
+VALB      0000      0000      PROGA       YES         YES       NO        
+PROGA     0000      0000      DEFAULT     YES         NO        NO        

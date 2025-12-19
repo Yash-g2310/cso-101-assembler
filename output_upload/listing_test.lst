@@ -1,0 +1,19 @@
+SIC/XE Assembler - Listing File
+Program: PROGA
+================================
+
+LINE  ADDRESS  LABEL      OPCODE     OPERAND         OBJECT CODE
+======================================================================
+1     000000   PROGA      START      0               
+2     000000              EXTDEF     VALA            
+3     000000              EXTREF     VALB, VALC      
+4     000000   REF1       +LDA       VALB            03 10 00 00
+5     000004   REF2       LDT        VALA            77 20 07
+6     000007   REF3       +LDX       VALC            07 10 00 00
+7     00000B              RSUB                       4F 20 00
+8     00000E   VALA       WORD       0               00 00 00
+9     000011   REF4       WORD       VALB            00 00 00
+10    000014              END        REF1            
+
+======================================================================
+Program Length: 20 bytes (0x14)

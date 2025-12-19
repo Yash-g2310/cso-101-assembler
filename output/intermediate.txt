@@ -1,0 +1,10 @@
+000000 PROGA      START      0
+000000            EXTDEF     VALA
+000000            EXTREF     VALB, VALC
+000000 REF1       +LDA       VALB
+000004 REF2       LDT        VALA
+000007 REF3       +LDX       VALC
+00000B            RSUB       
+00000E VALA       WORD       0
+000011 REF4       WORD       VALB
+000014            END        REF1

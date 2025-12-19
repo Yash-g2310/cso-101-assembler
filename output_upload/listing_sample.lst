@@ -1,0 +1,25 @@
+SIC/XE Assembler - Listing File
+Program: SUM
+================================
+
+LINE  ADDRESS  LABEL      OPCODE     OPERAND         OBJECT CODE
+======================================================================
+1     000000   SUM        START      0               
+2     000000   FIRST      LDX        #0              05 00 00
+3     000003              LDA        #0              01 00 00
+4     000006              +LDB       #TABLE2         69 10 17 90
+5     00000A              BASE       TABLE2          
+6     00000A   LOOP       ADD        TABLE,X         1B A0 13
+7     00000D              ADD        TABLE2,X        1B C0 00
+8     000010              TIX        COUNT           2F 20 0A
+9     000013              JLT        LOOP            3B 2F F4
+10    000016              +STA       TOTAL           0F 10 2F 00
+11    00001A              RSUB                       4F 20 00
+12    00001D   COUNT      RESW       1               
+13    000020   TABLE      RESW       2000            
+14    001790   TABLE2     RESW       2000            
+15    002F00   TOTAL      RESW       1               
+16    002F03              END        FIRST           
+
+======================================================================
+Program Length: 12035 bytes (0x2F03)

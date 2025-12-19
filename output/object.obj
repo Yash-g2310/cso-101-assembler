@@ -1,0 +1,26 @@
+# Combined object file for all CSECTs
+# Individual CSECT files: DEFAULT.obj, PROGA.obj
+
+# CSECT: DEFAULT
+# ==========================================
+HDEFAULT000000000014
+
+E000000
+
+# CSECT: PROGA
+# ==========================================
+HPROGA 000000000014
+
+DVALA  00000E
+
+RVALB  VALC  
+
+T0000001403100000772007071000004F2000000000000000
+
+M00000105+VALB
+M00000805+VALC
+M00001106
+M00001106+VALB
+
+E000000
+
